@@ -185,7 +185,7 @@ Note-Keeper/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/coderMayank69/Note-Keeper.git
+git clone https://github.com/mayankcodes-dev/Note-Keeper.git
 cd Note-Keeper
 ```
 
@@ -372,7 +372,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **Mayank Singh**
 
-- GitHub: [@coderMayank69](https://github.com/coderMayank69)
+- GitHub: [@mayankcodes-dev](https://github.com/mayankcodes-dev)
 
 ---
 
